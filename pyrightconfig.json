@@ -1,0 +1,8 @@
+{
+  "include": ["."],
+  "extraPaths": [".", "utils", "dataset"],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none"
+}

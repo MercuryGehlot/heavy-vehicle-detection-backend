@@ -1,0 +1,22 @@
+# Virtual environments
+yolo_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# YOLO models
+*.pt
+
+# Videos
+*.mp4
+
+# Generated outputs
+debug_crops/
+uploads/
+data/crops/
+data/pdfs/
+
+# macOS
+.DS_Store

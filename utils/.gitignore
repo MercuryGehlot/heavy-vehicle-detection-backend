@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+yolo_env/
+
+debug_crops/
+data/crops/
+data/pdfs/
+uploads/
+
+*.pt
+*.mp4
+*.xlsx
